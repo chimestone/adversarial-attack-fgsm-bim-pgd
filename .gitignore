@@ -25,6 +25,10 @@ outputs/*.pdf
 outputs/*.zip
 outputs/*.rar
 
+# Project documents (personal info, templates)
+*.docx
+*.pdf
+
 # OS
 .DS_Store
 Thumbs.db
