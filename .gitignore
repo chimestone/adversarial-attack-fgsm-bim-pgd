@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data (downloaded by torchvision)
+data/
+
+# Outputs (generated files)
+outputs/*.pth
+outputs/*.png
+outputs/*.docx
+outputs/*.pdf
+outputs/*.zip
+outputs/*.rar
+
+# OS
+.DS_Store
+Thumbs.db
